@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+h1 {
+  background-color: #081b31;
+  color: #fff;
+  height: 5rem;
+  line-height: 5rem;
+  font-size: clamp(1.25rem, 5vmin, 2rem);
+  padding: 0 1rem;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 6vmin, 3rem);
+  margin-top: clamp(2rem, 8vmin, 5rem);
+  padding: 0 1rem;
+}
+
+.choice {
+  height: clamp(90px, 22vmin, 165px);
+  width: clamp(90px, 22vmin, 165px);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.choice:hover {
+  cursor: pointer;
+  background-color: #081b31;
+}
+
+img {
+  height: clamp(80px, 20vmin, 150px);
+  width: clamp(80px, 20vmin, 150px);
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: clamp(1.25rem, 4vmin, 2rem);
+  margin-top: clamp(1.5rem, 6vmin, 3rem);
+  gap: clamp(2rem, 10vmin, 5rem);
+  padding: 0 1rem;
+}
+
+#user-score,
+#comp-score {
+  font-size: clamp(2.5rem, 8vmin, 4rem);
+}
+
+.msg-container {
+  margin-top: clamp(2rem, 8vmin, 5rem);
+  padding: 0 1rem;
+}
+
+#msg {
+  background-color: #081b31;
+  color: #fff;
+  font-size: clamp(1.1rem, 4vmin, 2rem);
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+/* Extra tightening for very small phones */
+@media (max-width: 360px) {
+  .choices {
+    gap: 1.25rem;
+  }
+
+  .score-board {
+    gap: 1.5rem;
+  }
+}
